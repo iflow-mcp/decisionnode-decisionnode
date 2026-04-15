@@ -1,5 +1,5 @@
 {
-  "name": "decisionnode",
+  "name": "@iflow-mcp/decisionnode-decisionnode",
   "version": "0.5.3",
   "description": "Record structured decisions once, search them from all your AI coding tools — a shared structured semantic memory store across Claude Code, Cursor, Windsurf, Antigravity, and every MCP client.",
   "keywords": [
@@ -28,9 +28,7 @@
   },
   "type": "module",
   "bin": {
-    "decide": "./dist/cli.js",
-    "decisionnode": "./dist/cli.js",
-    "decide-mcp": "./dist/mcp/server.js"
+    "iflow-mcp_decisionnode-decisionnode": "./dist/mcp/server.js"
   },
   "files": [
     "dist",
